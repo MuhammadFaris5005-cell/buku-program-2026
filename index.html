@@ -684,7 +684,7 @@ function tick(){
   if(ms>0){
     const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4),sc=Math.floor(ms%6e4/1e3);
     html='<div class="row4">'+[[d,"Hari"],[h,"Jam"],[m,"Minit"],[sc,"Saat"]].map(([v,l])=>`<div class="cdb"><b>${String(v).padStart(2,"0")}</b><span>${l}</span></div>`).join("")+"</div>";
-    msg=ms<864e5?"Kurang sehari lagi":Math.ceil(ms/864e5)+" hari lagi";
+    msg=d>0?d+" hari "+(h?h+" jam ":"")+"lagi":(h?h+" jam ":"")+m+" minit lagi";
   }else if(now<END){html='<div class="cdmsg">Majlis sedang berlangsung. Selamat menyaksikan!</div>';msg="Majlis sedang berlangsung"}
   else{html='<div class="cdmsg">Alhamdulillah, majlis telah berlangsung. Tahniah kepada semua penerima!</div>';msg="Alhamdulillah, majlis telah berlangsung"}
   if(mini)mini.textContent=(ms>0?"⏳ ":"✨ ")+msg;
