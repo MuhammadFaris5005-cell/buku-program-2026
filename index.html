@@ -359,7 +359,6 @@ add("kehadiran","Daftar Kehadiran",`
     <input type="text" id="fMurid" placeholder="Taip nama anak, cth: Aisyah" maxlength="90">
     <div class="sug" id="fSug"></div>
     <div class="picked" id="fPicked" hidden></div>
-    <label class="chk"><input type="checkbox" id="fLain"> Anak saya bukan penerima anugerah</label>
     <label class="l" for="fNama">Nama ibu bapa / penjaga</label>
     <input type="text" id="fNama" placeholder="Nama penuh" maxlength="80" autocomplete="name">
     <label class="l">Hubungan dengan murid <span style="text-transform:none;letter-spacing:0;font-weight:600;color:#5d6b70">(boleh pilih lebih daripada satu)</span></label>
@@ -400,13 +399,7 @@ add("maklumat","Maklumat Majlis",`
     <dt>Perasmi</dt><dd>${INFO.perasmi}</dd>
     <dt>Kaedah</dt><dd>Secara bersemuka</dd>
   </dl></div>
-  <div class="sect">Kehadiran Dijangka</div>
-  <div class="stats">
-    <div class="stat"><b data-count="41">41</b><span>Guru &amp; Staf</span></div>
-    <div class="stat"><b data-count="170">170</b><span>Ibu Bapa &amp; Penjaga</span></div>
-    <div class="stat"><b data-count="89">89</b><span>Penerima Anugerah</span></div>
-    <div class="stat"><b data-count="479">479</b><span>Murid</span></div>
-  </div>
+
  </div><div class="pfoot">Majlis Anugerah Kecemerlangan 2026</div>`);
 
 /* ---------- 4. LATAR BELAKANG & OBJEKTIF ---------- */
@@ -697,7 +690,7 @@ tick(); setInterval(tick,1000);
   const KEY="srabjb-kehadiran-2026";
   const byName={}; INDEX.forEach(x=>{(byName[x.n]=byName[x.n]||[]).includes(x.c)||byName[x.n].push(x.c)});
   const NAMES=Object.keys(byName);
-  const f=$("hdForm"),mu=$("fMurid"),sug=$("fSug"),pk=$("fPicked"),lain=$("fLain"),err=$("fErr"),btn=$("fBtn");
+  const f=$("hdForm"),mu=$("fMurid"),sug=$("fSug"),pk=$("fPicked"),lain={checked:false,addEventListener(){}},err=$("fErr"),btn=$("fBtn");
   let picked=null,hub=new Set(),bil="2";
   const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return []}};
   const save=a=>{try{localStorage.setItem(KEY,JSON.stringify(a))}catch(e){}};
@@ -725,7 +718,7 @@ tick(); setInterval(tick,1000);
     const parts=q.split(/\s+/);
     const hits=NAMES.filter(n=>{const k=norm(n);return parts.every(p=>k.includes(p))}).slice(0,6);
     sug.innerHTML=hits.length?hits.map(n=>`<button type="button" data-n="${esc(n)}"><b>${esc(n)}</b><span>${esc(byName[n][0])}${byName[n].length>1?" +"+(byName[n].length-1):""}</span></button>`).join("")
-      :`<div class="note" style="text-align:left;margin:4px 2px">Tiada nama sepadan. Semak ejaan, atau tandakan kotak di bawah jika anak bukan penerima anugerah.</div>`;
+      :`<div class="note" style="text-align:left;margin:4px 2px">Tiada nama sepadan. Cuba taip sebahagian nama sahaja, contohnya nama pertama anak.</div>`;
   });
   sug.addEventListener("click",e=>{const b=e.target.closest("button[data-n]");if(b)setPicked(b.dataset.n)});
   lain.addEventListener("change",()=>{setPicked(null);sug.innerHTML="";mu.placeholder=lain.checked?"Nama penuh dan kelas anak":"Taip nama anak, cth: Aisyah"});
