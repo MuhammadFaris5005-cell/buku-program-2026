@@ -375,7 +375,7 @@ const PENERIMA = [
   "Kehadiran Terbaik Tahun 2 Baihaqi"
  ],
  [
-  "NURIN DARWISYAH BINTI MOHAMAMMAD KHAIRUL NIZAR",
+  "NURIN DARWISYAH BINTI MOHAMMAD KHAIRUL NIZAR",
   "Kehadiran Terbaik Tahun 2 Baihaqi"
  ],
  [
