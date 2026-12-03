@@ -436,8 +436,8 @@ add("aturcara","Atur Cara Majlis",`
         <li>Anugerah PAJSK Tertinggi (Tahun 4, 5 dan 6)</li>
         <li>Anugerah Khas Pencapaian Tertinggi Kokurikulum<br><small>TKRS Peringkat Kebangsaan · Nasyid Peringkat Kebangsaan · Catur Peringkat MSSM</small></li>
         <li>Anugerah Khas Lonjakan Prestasi Kokurikulum<br><small>Catur SUKMA · Catur Antarabangsa</small></li>
-        <li>Anugerah Pelajar Terbaik SDEA 9A SAKJ Daerah Johor Bahru 2025</li>
         <li>Anugerah Khas Wira dan Wirawati SRAB 2026</li>
+        <li>Anugerah Pelajar Terbaik SDEA 9A SAKJ Daerah Johor Bahru 2025</li>
       </ul></li>
     <li><div class="tm">11.30 pagi</div><div class="ev">Majlis tamat</div></li>
   </ul>
@@ -505,17 +505,17 @@ const jump = {};
   const body = block(1,"PAJSK Tertinggi",s1)+block(2,"Peringkat Kebangsaan",s2)+block(3,"Peringkat SUKMA",s3)+block(4,"Peringkat Antarabangsa",s4)+block(5,"Lain-lain",rest);
   add("koko","Kokurikulum & PAJSK",`<div class="frame"></div><div class="pg-scroll">${head("Anugerah Khas","Kokurikulum & PAJSK","PAJSK · Kebangsaan · SUKMA · Antarabangsa")}${body}</div><div class="pfoot">Majlis Anugerah Kecemerlangan 2026</div>`);
 })();
-// SDEA
-(function(){
-  const pg = NEXTPG(); jump.sdea = pg;
-  const rows = DATA.sdea.map((n,i)=>row(n,i,{rank:i+1,cat:"9A SDEA Peringkat Daerah JB",pg}).replace(/class="rk (r\d)?"/,'class="rk dot"')).join("");
-  add("sdea","9A SDEA",`<div class="frame"></div><div class="pg-scroll">${head("Anugerah Peringkat Daerah","9A SDEA Tahun 2025","Peringkat Daerah Johor Bahru · "+DATA.sdea.length+" orang murid")}${grp("Anugerah","Pencapaian 9A SDEA",DATA.sdea.map((n,i)=>`<div class="rw" data-n="${esc(n)}"><div class="rk">${i+1}</div><div class="nm">${esc(n)}</div></div>`).join(""))}</div><div class="pfoot">Majlis Anugerah Kecemerlangan 2026</div>`);
-})();
 // ANUGERAH KHAS GURU BESAR: WIRA & WIRAWATI
 (function(){
   const pg = NEXTPG(); jump.khas = pg;
   const body = DATA.khas.map(x=>grp("Anugerah Khas",title(x.kategori).replace("Srab","SRAB"),row(x.nama,0,{dot:true,sub:"Kelas "+title(x.kelas),cat:title(x.kategori).replace("Srab","SRAB"),pg}))).join("");
   add("khas","Wira & Wirawati",`<div class="frame"></div><div class="pg-scroll">${head("Anugerah Khas","Wira & Wirawati SRAB 2026","Anugerah khas Guru Besar")}${body}</div><div class="pfoot">Majlis Anugerah Kecemerlangan 2026</div>`);
+})();
+// SDEA
+(function(){
+  const pg = NEXTPG(); jump.sdea = pg;
+  const rows = DATA.sdea.map((n,i)=>row(n,i,{rank:i+1,cat:"9A SDEA Peringkat Daerah JB",pg}).replace(/class="rk (r\d)?"/,'class="rk dot"')).join("");
+  add("sdea","9A SDEA",`<div class="frame"></div><div class="pg-scroll">${head("Anugerah Peringkat Daerah","9A SDEA Tahun 2025","Peringkat Daerah Johor Bahru · "+DATA.sdea.length+" orang murid")}${grp("Anugerah","Pencapaian 9A SDEA",DATA.sdea.map((n,i)=>`<div class="rw" data-n="${esc(n)}"><div class="rk">${i+1}</div><div class="nm">${esc(n)}</div></div>`).join(""))}</div><div class="pfoot">Majlis Anugerah Kecemerlangan 2026</div>`);
 })();
 
 /* ---------- Menu senarai anugerah ---------- */
@@ -527,8 +527,8 @@ pages[MENU_AT].html = `<div class="frame"></div><div class="pg-scroll">
        ["nilam","📖","NILAM Terbaik","Tahap 1 & Tahap 2"],
        ["hadir","🕌","Kehadiran Terbaik","Kehadiran penuh sehingga Oktober 2026"],
        ["koko","🏆","Kokurikulum & PAJSK","PAJSK, Kebangsaan, SUKMA, Antarabangsa"],
-       ["sdea","⭐","9A SDEA","Peringkat Daerah Johor Bahru"],
-       ["khas","👑","Wira & Wirawati SRAB 2026","Anugerah khas Guru Besar"]]
+       ["khas","👑","Wira & Wirawati SRAB 2026","Anugerah khas Guru Besar"],
+       ["sdea","⭐","9A SDEA","Peringkat Daerah Johor Bahru"]]
      .map(([k,ic,t,s])=>`<button class="mi" data-go="${jump[k]}"><div class="ic">${ic}</div><div class="tx"><b>${t}</b><span>${s}</span></div><div class="go">›</div></button>`).join("")}
   </div>
   <p class="body" style="margin-top:16px;text-align:center;color:#5d6b70;font-size:13px">Tip: tekan ikon <b>🔍</b> di bawah untuk mencari nama murid.</p>
