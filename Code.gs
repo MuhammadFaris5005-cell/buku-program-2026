@@ -212,7 +212,7 @@ const PENERIMA = [
  ],
  [
   "NUR DHIYA ALISHA BINTI MD SANI",
-  "Matematik Terbaik Tahun 6"
+  "Matematik Terbaik Tahun 6; Kehadiran Terbaik Tahun 6 Syafie"
  ],
  [
   "QAYL ANAQI BIN HILMI",
@@ -228,51 +228,11 @@ const PENERIMA = [
  ],
  [
   "ZARA NUR AINA BINTI ZULFAKAR",
-  "Matematik Terbaik Tahun 6"
+  "Matematik Terbaik Tahun 6; Kehadiran Terbaik Tahun 6 Maliki"
  ],
  [
   "AAIRA AMANDA BINTI AMIRUL ASHRAF",
   "NILAM Terbaik Tahap 1"
- ],
- [
-  "JANNAH AZZAHRAA BINTI ANIZAN",
-  "Kehadiran Terbaik Tahun 1 Bukhari"
- ],
- [
-  "ANNUR LAILA BINTI NORAZWAN",
-  "Kehadiran Terbaik Tahun 2 Nasaie"
- ],
- [
-  "NUR ARISSA MIKAYLA BINTI MOHD FAUZE",
-  "Kehadiran Terbaik Tahun 2 Baihaqi"
- ],
- [
-  "MUHAMMAD IQBAL AKIFF BIN MOHD AFFEZ",
-  "Kehadiran Terbaik Tahun 3 Hanafi"
- ],
- [
-  "SITI SYAFIQAH HUMAIRA BINTI SALLEHUDIN",
-  "Kehadiran Terbaik Tahun 3 Hambali"
- ],
- [
-  "HANNAH HUMAIRAH BINTI MUHAMAD IDRUS",
-  "Kehadiran Terbaik Tahun 4 Tabrani"
- ],
- [
-  "AHMAD AKASYAH BIN AHMAD ASIF",
-  "Kehadiran Terbaik Tahun 4 Tirmidzi"
- ],
- [
-  "MAWAR BINTI KHAIRUL AZHARIZAN",
-  "Kehadiran Terbaik Tahun 5 Ibnu Majah"
- ],
- [
-  "AIRISH NUR ZAHIRAH BINTI MOHD ZAMRI",
-  "Kehadiran Terbaik Tahun 6 Syafie"
- ],
- [
-  "NUR SYAZWANA BINTI ABDUS SHAHID",
-  "Kehadiran Terbaik Tahun 6 Maliki"
  ],
  [
   "MUHAMMAD AMIRUL ARIF BIN MOHD ZAILANI",
@@ -385,6 +345,86 @@ const PENERIMA = [
  [
   "NURUL DHIYA ZAFIRA BINTI MOHD FARHAN",
   "9A SDEA 2025 (Daerah JB)"
+ ],
+ [
+  "JANNAH AZZAHRAA BINTI ANIZAN",
+  "Kehadiran Terbaik Tahun 1 Bukhari"
+ ],
+ [
+  "MUHAMMAD IRFAN ALIFF BIN MOHD AFFEZ",
+  "Kehadiran Terbaik Tahun 1 Bukhari"
+ ],
+ [
+  "AMINAH ANNISA BINTI MOHD AHMFIRDAUS",
+  "Kehadiran Terbaik Tahun 1 Muslim"
+ ],
+ [
+  "ANNUR LAILA BINTI NORAZWAN",
+  "Kehadiran Terbaik Tahun 2 Nasaie"
+ ],
+ [
+  "HELENA IRDINA BINTI MUHAMMAD NAZRI",
+  "Kehadiran Terbaik Tahun 2 Nasaie"
+ ],
+ [
+  "KHAIRAH HUMAIRAH BINTI MOHAMAD IZZUDDIN",
+  "Kehadiran Terbaik Tahun 2 Baihaqi"
+ ],
+ [
+  "NUR ARISSA MIKAYLA BINTI MOHD FAUZE",
+  "Kehadiran Terbaik Tahun 2 Baihaqi"
+ ],
+ [
+  "NURIN DARWISYAH BINTI MOHAMAMMAD KHAIRUL NIZAR",
+  "Kehadiran Terbaik Tahun 2 Baihaqi"
+ ],
+ [
+  "SITI SYAFIQAH HUMAIRA BINTI SALLEHUDIN",
+  "Kehadiran Terbaik Tahun 3 Hambali"
+ ],
+ [
+  "MUHAMMAD IQBAL AKIFF BIN MOHD AFFEZ",
+  "Kehadiran Terbaik Tahun 3 Hanafi"
+ ],
+ [
+  "HANNAH HUMAIRAH BINTI MUHAMAD IDRUS",
+  "Kehadiran Terbaik Tahun 4 Tabrani"
+ ],
+ [
+  "AHMAD AKASYAH BIN AHMAD ASIF",
+  "Kehadiran Terbaik Tahun 4 Tirmidzi"
+ ],
+ [
+  "AHMAD AKRAM BIN MOHD NASIR",
+  "Kehadiran Terbaik Tahun 4 Tirmidzi"
+ ],
+ [
+  "MOHAMAD IBBRAHIEM FAYYAD BIN NURDY EDDIWAN",
+  "Kehadiran Terbaik Tahun 4 Tirmidzi"
+ ],
+ [
+  "MAWAR BINTI KHAIRUL AZHARIZAN",
+  "Kehadiran Terbaik Tahun 5 Ibnu Majah"
+ ],
+ [
+  "AIRISH NUR ZAHIRAH BINTI MOHD ZAMRI",
+  "Kehadiran Terbaik Tahun 6 Syafie"
+ ],
+ [
+  "AISH AMMAR BIN ADAM",
+  "Kehadiran Terbaik Tahun 6 Syafie"
+ ],
+ [
+  "DALEEYA HUMAIRA BINTI MOHAMAD SHAHZREEN",
+  "Kehadiran Terbaik Tahun 6 Syafie"
+ ],
+ [
+  "MUHAMMAD AIDIL ZAFRAN BIN MOHD ZAHAR",
+  "Kehadiran Terbaik Tahun 6 Syafie"
+ ],
+ [
+  "NUR SYAZWANA BINTI ABDUS SHAHID",
+  "Kehadiran Terbaik Tahun 6 Maliki"
  ]
 ];
 
