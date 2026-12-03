@@ -276,7 +276,7 @@ const PENERIMA = [
  ],
  [
   "NUR AFRINA BINTI MOHD RAHMAT",
-  "Pencapaian Tertinggi Kokurikulum Catur Peringkat MSSM; Lonjakan Prestasi Kokurikulum Catur (sukma)"
+  "Pencapaian Tertinggi Kokurikulum Catur Peringkat MSSM; Lonjakan Prestasi Kokurikulum Catur (sukma); Wirawati SRAB 2026"
  ],
  [
   "MIFTAHUL AISYAH BINTI MOHD NUR AL SUFI",
@@ -284,7 +284,7 @@ const PENERIMA = [
  ],
  [
   "MUHAMMAD AYUB BIN MOHD NUR AL SUFI",
-  "Lonjakan Prestasi Kokurikulum Catur (antarabangsa)"
+  "Lonjakan Prestasi Kokurikulum Catur (antarabangsa); Wira SRAB 2026"
  ],
  [
   "ANAS ABDULLAH FURQAN BIN MUHD KHAIRURIJAL",
